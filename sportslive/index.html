@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SportsLive | Dirette per società sportive · Paolo Savio</title>
+<meta name="description" content="Dirette sportive da smartphone o tablet Android, segnapunti remoto e una scheda partita per condividere diretta e replay. Richiedi una demo SportsLive.">
+<meta name="theme-color" content="#09090b">
+<link rel="canonical" href="https://www.paolosavio.eu/sportslive/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#09090b;--panel:#151519;--ink:#fafafa;--dim:#b8b8c2;--yellow:#facc15;--line:#ffffff24;--display:"Playfair Display",Georgia,serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:6rem}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 Inter,system-ui,sans-serif}a{color:inherit;text-decoration:none}a:focus-visible,summary:focus-visible{outline:2px solid #fff;outline-offset:5px}.pitch a:focus-visible{outline-color:#111}p,h1,h2,h3,figure{margin:0}.wrap{width:min(1200px,calc(100% - 3rem));margin-inline:auto}
+nav{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);background:#09090bf1;backdrop-filter:blur(16px)}.bar{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{display:flex;align-items:center;gap:.65rem;font-weight:800;line-height:1.2}.mark{background:var(--yellow);color:#111;width:2.55rem;height:2.55rem;display:grid;place-items:center;border-radius:50%;font-size:.92rem}.by{display:block;color:var(--dim);font-size:.86rem;font-weight:500}.navlinks{display:flex;gap:1.7rem;color:var(--dim)}.navlinks a:hover,.back:hover{color:var(--yellow)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.65rem 1.15rem;border-radius:999px;border:1px solid transparent;font-weight:750;line-height:1.2;text-align:center}.primary{background:var(--yellow);color:#14110a}.primary:hover{background:#ffdf62}.secondary{border-color:var(--line)}.secondary:hover{border-color:var(--yellow)}
+.hero{padding:clamp(3.75rem,8vw,7.5rem) 0;background:radial-gradient(ellipse at 87% 35%,#facc151d,transparent 58%)}.hero .wrap{display:grid;grid-template-columns:1fr 1.04fr;align-items:center;gap:clamp(2rem,4vw,4.2rem)}.eyebrow{color:var(--yellow);font-size:.86rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}
+h1,h2{font-family:var(--display);line-height:1.04;letter-spacing:-.034em}h1{font-size:clamp(2.8rem,5.7vw,5.4rem);margin:.8rem 0 1.25rem}h1 em{font-style:normal;color:var(--yellow)}h2{font-size:clamp(2.2rem,4vw,3.8rem);margin:.45rem 0 1rem}.lead{font-size:clamp(1.05rem,1.5vw,1.21rem);color:var(--dim);max-width:48ch}.actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.65rem}.tags{display:flex;flex-wrap:wrap;gap:.42rem 1.15rem;margin-top:1.45rem;color:var(--dim);font-size:.9rem}.tags span:before{content:"";display:inline-block;width:.44rem;height:.44rem;border-radius:50%;background:var(--yellow);margin-right:.45rem;vertical-align:.13em}
+.studio{padding:.68rem;border:1px solid var(--line);border-radius:1.3rem;background:#141417;box-shadow:0 25px 65px #0009}.studio-top,.studio-bottom{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.45rem .45rem .75rem;font-size:.88rem}.studio-top span:last-child{color:var(--dim);text-align:right}.studio-bottom{padding:.7rem .45rem .25rem;color:var(--dim)}.video{position:relative;aspect-ratio:16/10;overflow:hidden;border-radius:.78rem;isolation:isolate;background:#25262d}.video img{width:100%;height:100%;object-fit:cover;display:block}.video:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0007 0%,transparent 34%,transparent 45%,#000b);z-index:0}.live,.score{position:absolute;z-index:1}.live{top:.65rem;left:.65rem;background:#b42328;color:#fff;border-radius:.32rem;padding:.14rem .55rem;font-weight:800;font-size:.83rem}.score{bottom:.6rem;left:.6rem;right:.6rem;width:fit-content;max-width:calc(100% - 1.2rem);display:flex;flex-wrap:wrap;gap:.12rem .45rem;align-items:center;padding:.3rem .55rem;border-radius:.4rem;background:#111119f2;font-size:clamp(.8rem,1.55vw,1rem);font-weight:750}.score b{color:#14110a;background:var(--yellow);padding:.04rem .4rem;border-radius:.2rem;font-variant-numeric:tabular-nums;white-space:nowrap}figcaption{color:var(--dim);font-size:.86rem;margin-top:.7rem}
+section{padding:clamp(3.4rem,7vw,6rem) 0;border-top:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.7rem}.card{padding:1.4rem;border-radius:1.15rem;border:1px solid var(--line);background:var(--panel)}.card h3{line-height:1.24;font-size:1.2rem;margin:.5rem 0}.card p,.features p,details p{color:var(--dim)}.step{display:block;color:var(--yellow);font-weight:800;font-size:.9rem}.features{display:grid;grid-template-columns:.94fr 1fr;gap:2rem;align-items:start}.features .list{display:grid;gap:.9rem}.feature{padding:0 0 .85rem;border-bottom:1px solid var(--line)}.feature:last-child{border-bottom:0}.feature h3{font-size:1.1rem;margin-bottom:.22rem}
+details{border-bottom:1px solid var(--line);padding:.9rem 0}summary{cursor:pointer;font-weight:700}details p{margin:.5rem 0 0;max-width:72ch}.faq{max-width:840px}.pitch{background:var(--yellow);color:#161209}.pitch .eyebrow{color:#463700}.pitch p:not(.eyebrow){max-width:62ch}.pitch .btn{background:#111;color:#fff}.pitch .btn:hover{background:#34302a}.back{color:var(--dim)}footer{padding:1.55rem 0;color:var(--dim);font-size:.9rem}footer .wrap{display:flex;gap:.5rem 1.2rem;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:850px){.hero .wrap,.features{grid-template-columns:1fr}.studio{max-width:650px}.navlinks{display:none}}@media(max-width:650px){.wrap{width:calc(100% - 2rem)}.grid{grid-template-columns:1fr}.hero{padding:3rem 0}.bar{min-height:63px}.brand{gap:.42rem}.by{font-size:.8rem}.bar .btn{font-size:.88rem;padding:.6rem .8rem}.card{padding:1.2rem}.studio-top,.studio-bottom{font-size:.8rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.tour{background:radial-gradient(ellipse at 70% 22%,#25200f 0%,#111116 46%,#09090b 85%)}.tour-intro{max-width:64ch}.tour-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;margin:2rem 0 1.15rem}.tour-nav[hidden],.tour-panel[hidden]{display:none}.tour-nav button{min-height:48px;color:var(--ink);font:inherit;font-weight:700;line-height:1.24;background:#1a1a1e;border:1px solid var(--line);border-radius:.7rem;padding:.62rem .5rem;cursor:pointer}.tour-nav button[aria-selected="true"]{background:var(--yellow);border-color:var(--yellow);color:#171409}.tour-nav button:focus-visible{outline:2px solid white;outline-offset:3px}.tour-nav button:hover:not([aria-selected="true"]){border-color:var(--yellow)}.tour-panel{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.3fr);gap:clamp(1.2rem,4vw,3rem);align-items:center;margin-top:1rem;padding:clamp(1rem,3vw,2rem);background:#121216;border:1px solid var(--line);border-radius:1.25rem}.tour-copy h3{font:700 clamp(1.8rem,3.8vw,3rem)/1.04 var(--display);margin:.42rem 0 .9rem}.tour-copy p:not(.eyebrow){color:var(--dim);margin-top:.74rem;max-width:54ch}.tour-copy strong{color:var(--ink)}.tour-shot{min-width:0}.tour-shot img{width:100%;height:auto;display:block;border-radius:.64rem;background:#0a0a0e;border:1px solid var(--line)}.tour-shot figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:.45rem 1rem;flex-wrap:wrap}.tour-shot figcaption a{color:var(--yellow);text-decoration:underline;text-underline-offset:.2em}.share-demo{display:grid;grid-template-columns:minmax(0,1fr);background:#0b0b0d;overflow:hidden;border-radius:.64rem;border:1px solid var(--line)}.share-demo img{aspect-ratio:16/8;object-fit:cover;object-position:50% 67%;border:0;border-radius:0}.share-caption{display:grid;gap:.08rem;padding:.8rem 1rem 1rem}.share-caption strong{font-size:clamp(1rem,3vw,1.5rem)}.share-caption span{color:var(--dim);font-size:.92rem}
+@media(max-width:850px){.tour-panel{grid-template-columns:1fr}}@media(max-width:600px){.tour-nav{grid-template-columns:repeat(2,minmax(0,1fr))}.tour-nav button{font-size:.9rem}.tour-panel{padding:.92rem}}
+</style>
+</head>
+<body>
+<nav aria-label="Navigazione principale"><div class="wrap bar">
+<a class="brand" href="https://www.paolosavio.eu/digital/"><span class="mark" aria-hidden="true">PS</span><span>SportsLive<span class="by">by Paolo Savio</span></span></a>
+<div class="navlinks"><a href="#tour">Tour dell’app</a><a href="#come-funziona">Come funziona</a><a href="#societa">Per le società</a><a href="#faq">FAQ</a></div>
+<a class="btn primary" href="#demo">Richiedi una demo</a>
+</div></nav>
+<main>
+<header class="hero"><div class="wrap">
+<div><p class="eyebrow">SportsLive · Per società sportive</p><h1>La tua squadra, <em>in diretta.</em></h1>
+<p class="lead">Riprendi la partita da smartphone o tablet Android. Un secondo telefono aggiorna il punteggio. Ai tifosi basta un link per seguire la gara e ritrovare il replay.</p>
+<div class="actions"><a class="btn primary" href="#demo">Richiedi una demo</a><a class="btn secondary" href="#tour">Guarda l’app</a></div>
+<div class="tags"><span>Android</span><span>Segnapunti remoto</span><span>OBS opzionale</span></div></div>
+<figure><div class="studio"><div class="studio-top"><strong>SportsLive</strong><span>Anteprima partita</span></div>
+<div class="video"><img src="app-preview/campo-demo.webp" alt="Scena dimostrativa di una partita di basket" width="505" height="505" fetchpriority="high"><span class="live">LIVE</span><div class="score"><span>Casa</span><b>42 – 38</b><span>Ospiti</span><span>· 3° quarto · 04:32</span></div></div>
+<div class="studio-bottom"><span>Video e punteggio</span><strong>EventLiveOne</strong></div></div>
+<figcaption>Esempio illustrativo di una diretta con tabellone SportsLive.</figcaption></figure>
+</div></header>
+<section id="come-funziona"><div class="wrap"><p class="eyebrow">Come funziona</p><h2>Dal campo ai tifosi, in tre passaggi.</h2>
+<div class="grid"><article class="card"><span class="step">01 · Prima della gara</span><h3>Prepara la partita</h3><p>Apri una gara in calendario oppure preparala a mano: sport, squadre, grafica e destinazione.</p></article>
+<article class="card"><span class="step">02 · Sul campo</span><h3>Premi «Vai in diretta»</h3><p>Il telefono o tablet sul cavalletto riprende. Un secondo dispositivo gestisce punteggio e cronometro.</p></article>
+<article class="card"><span class="step">03 · Per il pubblico</span><h3>Condividi la partita</h3><p>Invia il link in WhatsApp o sui social. Su EventLiveOne la stessa scheda ospita la diretta e il replay quando disponibile.</p></article></div></div></section>
+<section id="tour" class="tour" aria-labelledby="tour-heading">
+  <div class="wrap">
+    <p class="eyebrow">Dentro SportsLive</p>
+    <h2 id="tour-heading">Guarda come si usa.</h2>
+    <p class="lead tour-intro">Dalla preparazione alla condivisione. Le schermate di SportsLive vengono dall’app; la scheda per i tifosi è un esempio illustrativo.</p>
+    <div class="tour-nav" role="tablist" aria-label="Passaggi del tour" hidden>
+      <button type="button" id="tour-tab-prepara" aria-controls="tour-prepara">Prepara la gara</button>
+      <button type="button" id="tour-tab-live" aria-controls="tour-live">Vai in diretta</button>
+      <button type="button" id="tour-tab-score" aria-controls="tour-score">Gestisci il punteggio</button>
+      <button type="button" id="tour-tab-share" aria-controls="tour-share">Condividi</button>
+    </div>
+    <article id="tour-prepara" class="tour-panel" aria-labelledby="tour-title-prepara">
+      <div class="tour-copy"><p class="eyebrow">Prima della partita</p><h3 id="tour-title-prepara">Prepara la gara.</h3><p>Se il calendario è collegato, scegli una partita in programma. Altrimenti inserisci le squadre a mano: per partire non serve un calendario federale.</p><p><strong>Nell’app:</strong> imposta sport, squadre, colori e loghi. Scegli EventLiveOne o il canale YouTube della società già configurato, poi premi <strong>Apri regia</strong>.</p></div>
+      <figure class="tour-shot"><img src="app-preview/prepara-partita.webp" alt="Schermata reale SportsLive: destinazione, sport, squadre, colori, loghi e comando Apri regia." width="1600" height="1051" loading="lazy"><figcaption>Schermata reale · Partita e grafica <a target="_blank" rel="noopener" href="app-preview/prepara-partita.webp">Ingrandisci schermata</a></figcaption></figure>
+    </article>
+    <article id="tour-live" class="tour-panel" aria-labelledby="tour-title-live">
+      <div class="tour-copy"><p class="eyebrow">Sul campo</p><h3 id="tour-title-live">Vai in diretta.</h3><p>Metti lo smartphone o il tablet Android sul cavalletto. Dalla regia controlla inquadratura, livelli audio e connessione prima di partire.</p><p><strong>Nell’app:</strong> premi <strong>LIVE</strong> per trasmettere alla destinazione configurata. Per una prova senza andare online usa <strong>REC</strong>.</p></div>
+      <figure class="tour-shot"><img src="app-preview/regia-app.webp" alt="Schermata reale della regia SportsLive in prova: controlli Live, Rec, sorgente, tabellone e livelli audio." width="1600" height="1051" loading="lazy"><figcaption>Schermata reale · Regia in modalità di prova <a target="_blank" rel="noopener" href="app-preview/regia-app.webp">Ingrandisci schermata</a></figcaption></figure>
+    </article>
+    <article id="tour-score" class="tour-panel" aria-labelledby="tour-title-score">
+      <div class="tour-copy"><p class="eyebrow">Durante la gara</p><h3 id="tour-title-score">Gestisci il punteggio.</h3><p>Aggiorna il punteggio dalla regia oppure affidalo a una seconda persona, così chi riprende può concentrarsi sulla partita.</p><p><strong>In regia:</strong> il tabellone appare sopra il video. Nel flusso con segnapunti remoto, il secondo dispositivo aggiorna punteggio e cronometro sulla stessa partita.</p></div>
+      <figure class="tour-shot"><img src="app-preview/tabellone-app.webp" alt="Dettagli della schermata reale SportsLive: punteggio Home–Away, cronometro e comandi di regia." width="1260" height="510" loading="lazy"><figcaption>Dettagli reali · Tabellone in regia, non schermata del controller remoto <a target="_blank" rel="noopener" href="app-preview/tabellone-app.webp">Ingrandisci dettaglio</a></figcaption></figure>
+    </article>
+    <article id="tour-share" class="tour-panel" aria-labelledby="tour-title-share">
+      <div class="tour-copy"><p class="eyebrow">Per chi guarda</p><h3 id="tour-title-share">Condividi un link.</h3><p>Invia il link della gara su WhatsApp o sui social. Su EventLiveOne, chi guarda apre la scheda nel browser, senza installare SportsLive.</p><p><strong>Dopo la gara:</strong> quando il replay è disponibile e associato alla partita, lo si ritrova nello stesso link.</p></div>
+      <figure class="tour-shot"><div class="share-demo"><img src="app-preview/campo-demo.webp" alt="Illustrazione di una partita di basket in una palestra generica." width="505" height="505" loading="lazy"><div class="share-caption"><p class="eyebrow">EventLiveOne · Esempio</p><strong>Casa – Ospiti</strong><span>Diretta e replay nella scheda della partita</span></div></div><figcaption>Illustrazione della scheda per chi guarda. Non è un player attivo.</figcaption></figure>
+    </article>
+  </div>
+</section>
+<section id="societa"><div class="wrap features"><div><p class="eyebrow">Per le società</p><h2>La diretta ha i colori del club.</h2><p>Non serve allestire una regia per ogni partita. Il flusso base è pensato per chi è già sul campo.</p></div>
+<div class="list"><article class="feature"><h3>Video con l’identità della squadra</h3><p>Stemma, colori e spazio per gli sponsor nella grafica di gara.</p></article>
+<article class="feature"><h3>YouTube del club o scheda EventLiveOne</h3><p>Scegliamo la destinazione durante la configurazione, in base al canale e alle esigenze della società.</p></article>
+<article class="feature"><h3>OBS, se hai già una regia</h3><p>Puoi usare il tabellone SportsLive anche con OBS. Per la ripresa da telefono il computer non è necessario.</p></article></div></div></section>
+<section id="faq"><div class="wrap faq"><p class="eyebrow">FAQ</p><h2>Prima di scendere in campo.</h2>
+<details><summary>Che attrezzatura serve?</summary><p>Uno smartphone o tablet Android, un cavalletto e una connessione stabile in upload. Per affidare il punteggio a un’altra persona serve un secondo dispositivo.</p></details>
+<details><summary>Si può usare il canale YouTube della società?</summary><p>Sì, se il canale è abilitato alle dirette e la società ha gli accessi per configurarlo. Lo verifichiamo prima della prova.</p></details>
+<details><summary>Come si comincia?</summary><p>Con una demo e una partita pilota. Verifichiamo connessione, punteggio, grafiche e replay sul campo della società, prima di proporre il servizio.</p></details>
+</div></section>
+<section id="demo" class="pitch"><div class="wrap"><p class="eyebrow">Prova sul campo</p><h2>Partiamo da una partita della tua squadra.</h2><p>Scrivimi il nome della società, lo sport e la prossima gara. Ti propongo una prova con il tuo setup.</p><div class="actions"><a class="btn" href="mailto:info@paolosavio.eu?subject=Demo%20SportsLive%20per%20la%20mia%20societ%C3%A0&amp;body=Societ%C3%A0%3A%0ASport%3A%0AProssima%20gara%3A">Richiedi una demo via email</a></div></div></section>
+</main>
+<footer><div class="wrap"><span>SportsLive · Un progetto di Paolo Savio</span><a class="back" href="https://www.paolosavio.eu/digital/">Torna a Digital Tools</a></div></footer>
+<script>
+(function(){
+  var list=document.querySelector('.tour-nav'); if(!list) return;
+  var tabs=Array.from(list.querySelectorAll('button'));
+  var panels=tabs.map(function(tab){return document.getElementById(tab.getAttribute('aria-controls'));});
+  function activate(n,focus){
+    tabs.forEach(function(tab,i){
+      tab.setAttribute('aria-selected',String(n===i));
+      tab.tabIndex=n===i?0:-1;
+      panels[i].hidden=n!==i;
+    });
+    if(focus) tabs[n].focus();
+  }
+  tabs.forEach(function(tab,i){
+    tab.setAttribute('role','tab');
+    panels[i].setAttribute('role','tabpanel');
+    panels[i].setAttribute('aria-labelledby',tab.id);
+    panels[i].tabIndex=0;
+    tab.addEventListener('click',function(){activate(i,false);});
+    tab.addEventListener('keydown',function(e){
+      var next={ArrowLeft:(i+tabs.length-1)%tabs.length,ArrowRight:(i+1)%tabs.length,Home:0,End:tabs.length-1}[e.key];
+      if(next!==undefined){e.preventDefault();activate(next,true);}
+    });
+  });
+  activate(0,false);list.hidden=false;
+})();
+</script>
+</body></html>
